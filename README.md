@@ -44,6 +44,8 @@ cd installer && makensis installer.nsi
 zip -j dist/EasySwitcher-update.zip EasySwitcher.exe
 ```
 
+The icon is embedded from `rsrc_windows_amd64.syso` (generated from `assets/icon.ico` with [rsrc](https://github.com/akavel/rsrc)).
+
 Version number: `internal/winapp/app.go` (`Version`) and `installer/installer.nsi` (`VER`).
 
 ### Project layout
@@ -70,7 +72,7 @@ The settings window is drawn by the app itself, so no WebView or other runtime i
 
 ## Development
 
-This project was designed and built by ev1lares together with Claude (Anthropic's AI assistant), which wrote the code. The result has been reviewed and tested only partially, so bugs are possible; please report them in Issues.
+This project was designed and built together with Claude (Anthropic's AI assistant), which wrote the code. It has been tested only partially, so bugs are possible; please report them in Issues.
 
 ## License
 

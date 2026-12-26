@@ -1,4 +1,5 @@
 *.exe
+*.key
 dist/
 data/
 *.old
