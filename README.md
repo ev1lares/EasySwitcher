@@ -70,7 +70,7 @@ The settings window is drawn by the app itself, so no WebView or other runtime i
 
 ## Development
 
-This project was designed and built by [your name] together with Claude (Anthropic's AI assistant), which wrote the code. The result has been reviewed and tested only partially, so bugs are possible; please report them in Issues.
+This project was designed and built by ev1lares together with Claude (Anthropic's AI assistant), which wrote the code. The result has been reviewed and tested only partially, so bugs are possible; please report them in Issues.
 
 ## License
 
