@@ -68,6 +68,10 @@ The settings window is drawn by the app itself, so no WebView or other runtime i
 - Not every Windows version and keyboard setup has been tested. Please [open an issue](../../issues) if something misbehaves.
 - Because the app uses a keyboard hook, some antivirus programs may warn about it, especially for unsigned builds.
 
+## Development
+
+This project was designed and built by [your name] together with Claude (Anthropic's AI assistant), which wrote the code. The result has been reviewed and tested only partially, so bugs are possible; please report them in Issues.
+
 ## License
 
 Source code: [MIT](LICENSE). Dictionaries are derived from [wordfreq](https://github.com/rspeer/wordfreq) and licensed under CC BY-SA 4.0, see [NOTICE.md](NOTICE.md).
